@@ -1,0 +1,36 @@
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Configuración de editores
+.vscode/
+.idea/
+
+# Dependencias habituales
+node_modules/
+vendor/
+
+# Entornos virtuales Python
+venv/
+.venv/
+__pycache__/
+
+# Archivos compilados
+*.class
+*.pyc
+
+# Copias de seguridad locales
+*.sql
+*.zip
