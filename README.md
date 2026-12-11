@@ -37,14 +37,4 @@ El proyecto contempla:
 - Gestión de bases de datos.
 - Copias de seguridad.
 
-## 5. Tecnologías
 
-Las tecnologías definitivas se determinarán durante la fase de planificación técnica.
-
-## 6. Organización del proyecto
-
-Tablero Kanban: [Añadir aquí el enlace de Trello o Jira]
-
-## 7. Estado del proyecto
-
-Actualmente, MotoTech se encuentra en fase de planificación y diseño.
